@@ -4,7 +4,7 @@ A Claude skill that makes writing sound like a person. It rewrites the **structu
 
 ## Install
 
-**Claude app (web or desktop):** download [un-slop.zip](https://github.com/markpyvo/un-slop/raw/main/un-slop.zip), then go to **Customize → Skills** and upload it.
+**Claude app (web or desktop):** download [un-slop.zip](https://raw.githubusercontent.com/markpyvo/un-slop/main/un-slop.zip), then go to **Customize → Skills** and upload it.
 
 **Claude Code:**
 
